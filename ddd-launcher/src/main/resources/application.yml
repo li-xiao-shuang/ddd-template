@@ -1,0 +1,5 @@
+# Spring Boot 的常规应用配置文件
+server:
+  port: 8081
+  servlet:
+    context-path: /
